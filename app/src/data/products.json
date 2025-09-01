@@ -1,0 +1,58 @@
+[
+    {
+        "id": 1,
+        "images": "https://miniapp.nexus-shop.ru/Resources/Games/6c283056-a110-461f-a63a-f3bb49337ba3.jpg",
+        "name": "Mi-mi-mi",
+        "price": 7.99,
+        "game": "ClashRoyale"
+    },
+    {
+        "id": 2,
+        "images": "https://miniapp.nexus-shop.ru/Resources/Games/e7304e4c-3f91-495f-8622-d168f20eee96.jpg",
+        "name": "Sigma emoji",
+        "price": 7.99,
+        "game": "ClashRoyale"
+    },
+    {
+        "id": 3,
+        "images": "https://miniapp.nexus-shop.ru/Resources/Games/81817967-a5e6-466c-83f0-0f65cdde5686.jpg",
+        "name": "E.W.C.",
+        "price": 9.99,
+        "game": "ClashRoyale"
+    },
+    {
+        "id": 4,
+        "images": "https://miniapp.nexus-shop.ru/Resources/Games/9080eddd-5acd-484c-b5b1-53111460c9cd.jpg",
+        "name": "Unlock all champion",
+        "price": 13.99,
+        "game": "ClashRoyale"
+    },
+    {
+        "id": 5,
+        "images": "https://miniapp.nexus-shop.ru/Resources/Games/5c4c6ebb-74d7-4b9a-8d36-f1fe2628124f.jpg",
+        "name": "Diamond pass",
+        "price": 17.99,
+        "game": "ClashRoyale"
+    },
+    {
+        "id": 6,
+        "images": "https://miniapp.nexus-shop.ru/Resources/Games/2e6463ae-65a7-4a7f-9704-eb9604ce2664.jpg",
+        "name": "Brawl pass+",
+        "price": 17.99,
+        "game": "BrawlStars"
+    },
+    {
+        "id": 7,
+        "name": "мимими",
+        "images": "https://miniapp.nexus-shop.ru/Resources/Games/6c283056-a110-461f-a63a-f3bb49337ba3.jpg",
+        "price": 100.0,
+        "game": "ClashRoyale"
+    },
+    {
+        "id": 8,
+        "name": "test",
+        "images": "https://localhost",
+        "price": 100.0,
+        "game": "BrawlStars"
+    }
+]

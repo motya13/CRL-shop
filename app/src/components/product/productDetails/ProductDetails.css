@@ -1,0 +1,47 @@
+.caption-and-price-div {
+    margin: 0 11px 0 11px;
+}
+
+.only-img-div {
+    margin: 15px 11px;
+}
+
+.img-container-div {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+    border-radius: 11px;
+    overflow: hidden;
+    padding: 7px;
+    background-color: #40569e;
+}
+
+.gradient-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 50%;
+    background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);
+}
+
+.overlay-text {
+    position: absolute;
+    bottom: 10px;
+    left: 15px;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    z-index: 2;
+}
+
+.overlay-text {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    padding: 6px;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+}
